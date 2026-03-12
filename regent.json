@@ -1,0 +1,618 @@
+[
+  {
+    "card_name": "Defend (Regent)",
+    "class": "basic",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 5 Block."
+  },
+  {
+    "card_name": "Falling Star",
+    "class": "basic",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 7 damage. Apply 1 Weak. Apply 1 Vulnerable."
+  },
+  {
+    "card_name": "Strike (Regent)",
+    "class": "basic",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 6 damage."
+  },
+  {
+    "card_name": "Venerate",
+    "class": "basic",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 2 Starlight."
+  },
+  {
+    "card_name": "Astral Pulse",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 14 damage to ALL enemies."
+  },
+  {
+    "card_name": "BEGONE!",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 4 damage. Choose a card in your Hand to Transform into Minion Dive Bomb."
+  },
+  {
+    "card_name": "Celestial Might",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 6 damage 3 times."
+  },
+  {
+    "card_name": "Cloak of Stars",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 7 Block."
+  },
+  {
+    "card_name": "Collision Course",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 9 damage. Add a Debris into your Hand."
+  },
+  {
+    "card_name": "Cosmic Indifference",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 6 Block. Put a card from your Discard Pile on top of your Draw Pile."
+  },
+  {
+    "card_name": "Crescent Spear",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 6 damage. Deals 2 additional damage for ALL your cards that have a Starlight cost."
+  },
+  {
+    "card_name": "Crush Under",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 7 damage to ALL enemies. All enemies lose 1 Strength this turn."
+  },
+  {
+    "card_name": "Gather Light",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 7 Block. Gain 1 Starlight."
+  },
+  {
+    "card_name": "Glitterstream",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 11 Block. Next turn, gain 4 Block."
+  },
+  {
+    "card_name": "Glow",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 1 Starlight. Draw 2 cards."
+  },
+  {
+    "card_name": "Guiding Star",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 12 damage. Next turn, draw 2 cards."
+  },
+  {
+    "card_name": "Hidden Cache",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 1 Starlight. Next turn, gain 3 Starlight."
+  },
+  {
+    "card_name": "Know Thy Place",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Apply 1 Weak. Apply 1 Vulnerable. Exhaust."
+  },
+  {
+    "card_name": "Patter",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 8 Block. Gain 2 Vigor."
+  },
+  {
+    "card_name": "Photon Cut",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 10 damage. Draw 1 card. Put 1 card from your Hand on top of your Draw Pile."
+  },
+  {
+    "card_name": "Refine Blade",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Forge 6. Next turn, gain 1 Energy."
+  },
+  {
+    "card_name": "Solar Strike",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 8 damage. Gain 1 Starlight."
+  },
+  {
+    "card_name": "Spoils of Battle",
+    "class": "common",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Forge 10."
+  },
+  {
+    "card_name": "Wrought in War",
+    "class": "common",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 7 damage. Forge 5."
+  },
+  {
+    "card_name": "Alignment",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 2 Energy."
+  },
+  {
+    "card_name": "Black Hole",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you spend or gain Starlight, deal 3 damage to ALL enemies."
+  },
+  {
+    "card_name": "Bulwark",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 13 Block. Forge 10."
+  },
+  {
+    "card_name": "CHARGE!!",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Choose 2 cards in your Draw Pile to Transform into Minion Strikes."
+  },
+  {
+    "card_name": "Child of the Stars",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you spend Starlight, gain 2 Block for each Starlight spent."
+  },
+  {
+    "card_name": "Conqueror",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Forge 3. Sovereign Blade deals double damage to the enemy this turn."
+  },
+  {
+    "card_name": "Convergence",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Next turn, gain 1 Energy and 1 Starlight. Retain your Hand this turn."
+  },
+  {
+    "card_name": "Devastate",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 30 damage."
+  },
+  {
+    "card_name": "Furnace",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "At the start of your turn, Forge 4."
+  },
+  {
+    "card_name": "Gamma Blast",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 13 damage. Apply 2 Weak. Apply 2 Vulnerable."
+  },
+  {
+    "card_name": "Glimmer",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Draw 3 cards. Put 1 card from your Hand on top of your Draw Pile."
+  },
+  {
+    "card_name": "Hegemony",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 15 damage. Next turn, gain 2 Energy."
+  },
+  {
+    "card_name": "Kingly Kick",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 24 damage. Whenever you draw this card, reduce its cost by 1."
+  },
+  {
+    "card_name": "Kingly Punch",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 8 damage. Whenever you draw this card, increase its damage by 3 this combat."
+  },
+  {
+    "card_name": "Knockout Blow",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 30 damage. If this kills an enemy, gain 5 Starlight."
+  },
+  {
+    "card_name": "Largesse",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Another player adds 1 random Colorless card to their Hand."
+  },
+  {
+    "card_name": "Lunar Blast",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 4 damage for each Skill already played this turn."
+  },
+  {
+    "card_name": "Manifest Authority",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 7 Block. Add 1 random Colorless card into your Hand."
+  },
+  {
+    "card_name": "Monologue",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Whenever you play a card this turn, gain 1 Strength this turn."
+  },
+  {
+    "card_name": "Orbit",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Every 4 Energy you spend, gain 1 Energy."
+  },
+  {
+    "card_name": "Pale Blue Dot",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "If you play 5 or more cards in a turn, draw 1 card at the start of your next turn."
+  },
+  {
+    "card_name": "Parry",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you play Sovereign Blade, gain 6 Block."
+  },
+  {
+    "card_name": "Particle Wall",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 9 Block. Return this card to your Hand."
+  },
+  {
+    "card_name": "Pillar of Creation",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you create a card, gain 3 Block."
+  },
+  {
+    "card_name": "Prophesize",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Draw 6 cards."
+  },
+  {
+    "card_name": "Quasar",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Choose 1 of 3 random Colorless cards to add into your Hand."
+  },
+  {
+    "card_name": "Radiate",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 3 damage to ALL enemies for each Starlight gained this turn."
+  },
+  {
+    "card_name": "Reflect",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 17 Block. Blocked attack damage is reflected to your attacker this turn."
+  },
+  {
+    "card_name": "Resonance",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 1 Strength. ALL enemies lose 1 Strength."
+  },
+  {
+    "card_name": "Royal Gamble",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 9 Starlight. Exhaust."
+  },
+  {
+    "card_name": "Shining Strike",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 8 damage. Gain 2 Starlight. Put this card on top of your Draw Pile."
+  },
+  {
+    "card_name": "Spectrum Shift",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "At the start of your turn, add 1 random Colorless card into your Hand."
+  },
+  {
+    "card_name": "Stardust",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 5 damage to a random enemy X times."
+  },
+  {
+    "card_name": "Summon Forth",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Forge 8. Put Sovereign Blade into your Hand from anywhere."
+  },
+  {
+    "card_name": "Supermassive",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 5 damage. Deals 3 additional damage for each card you created this combat."
+  },
+  {
+    "card_name": "Terraforming",
+    "class": "uncommon",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 6 Vigor."
+  },
+  {
+    "card_name": "Arsenal",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you play a Colorless card, gain 1 Strength."
+  },
+  {
+    "card_name": "Beat into Shape",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 5 damage. Forge 5. Forges an additional 5 for every other time you've hit the enemy this turn."
+  },
+  {
+    "card_name": "Big Bang",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Draw 1 card. Gain 1 Energy. Gain 1 Starlight. Forge 5. Exhaust."
+  },
+  {
+    "card_name": "Bombardment",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 18 damage. At the start of your turn, plays from the Exhaust Pile. Exhaust."
+  },
+  {
+    "card_name": "Bundle of Joy",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Add 3 random Colorless cards into your Hand. Exhaust."
+  },
+  {
+    "card_name": "Comet",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 33 damage. Apply 3 Weak. Apply 3 Vulnerable."
+  },
+  {
+    "card_name": "Crash Landing",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 21 damage to ALL enemies. Fill your Hand with Debris."
+  },
+  {
+    "card_name": "Decisions, Decisions",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Draw 3 cards. Choose a Skill in your Hand and play it 3 times. Exhaust."
+  },
+  {
+    "card_name": "Dying Star",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Ethereal. Deal 9 damage to ALL enemies. ALL enemies lose 9 Strength this turn."
+  },
+  {
+    "card_name": "Foregone Conclusion",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Next turn, put 2 cards from your Draw Pile into your Hand."
+  },
+  {
+    "card_name": "GUARDS!!!",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Transform any number of cards in your Hand into Minion Sacrifice. Exhaust."
+  },
+  {
+    "card_name": "Genesis",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "At the start of your turn, gain 2 Starlight."
+  },
+  {
+    "card_name": "Hammer Time",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you Forge, all allies Forge as well."
+  },
+  {
+    "card_name": "Heavenly Drill",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 8 damage X times. Double X if it's 4 or more."
+  },
+  {
+    "card_name": "Heirloom Hammer",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 17 damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand."
+  },
+  {
+    "card_name": "I Am Invincible",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Gain 9 Block. At the end of your turn, if this is on top of your Draw Pile, play it."
+  },
+  {
+    "card_name": "Make It So",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 6 damage. Every 3 Skills you play in a turn, put this into your Hand."
+  },
+  {
+    "card_name": "Monarch's Gaze",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you attack an enemy, it loses 1 Strength this turn."
+  },
+  {
+    "card_name": "Neutron Aegis",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Gain 8 Plating."
+  },
+  {
+    "card_name": "Royalties",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "At the end of combat, gain 30 Gold."
+  },
+  {
+    "card_name": "Seeking Edge",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Forge 7. Sovereign Blade now deals damage to ALL enemies."
+  },
+  {
+    "card_name": "Seven Stars",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 7 damage to ALL enemies 7 times."
+  },
+  {
+    "card_name": "Sword Sage",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Increase the cost of Sovereign Blade by 1. Sovereign Blade now hits an additional time."
+  },
+  {
+    "card_name": "The Smith",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "skill",
+    "effect": "Forge 30."
+  },
+  {
+    "card_name": "Tyranny",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "At the start of your turn, draw 1 card and Exhaust 1 card from your Hand."
+  },
+  {
+    "card_name": "Void Form",
+    "class": "rare",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "End your turn. The first 2 cards you play each turn are free to play."
+  },
+  {
+    "card_name": "Meteor Shower",
+    "class": "ancient",
+    "character": "regent",
+    "card_type": "attack",
+    "effect": "Deal 14 damage to ALL enemies. Apply 2 Weak and Vulnerable to ALL enemies."
+  },
+  {
+    "card_name": "The Sealed Throne",
+    "class": "ancient",
+    "character": "regent",
+    "card_type": "power",
+    "effect": "Whenever you play a card, gain 1 Starlight."
+  }
+]
